@@ -1,0 +1,11 @@
+# Dataset and generated artifacts (keep out of public GitHub)
+data/
+archive.zip
+*.npz
+*.csv
+processed/
+__pycache__/
+.venv/
+venv/
+.ipynb_checkpoints/
+.env

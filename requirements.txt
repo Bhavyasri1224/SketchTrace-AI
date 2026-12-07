@@ -1,0 +1,9 @@
+numpy
+pandas
+opencv-python
+tqdm
+scikit-learn
+insightface
+onnxruntime
+gradio
+Pillow
